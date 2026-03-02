@@ -1,6 +1,7 @@
 - 😝 Oiii, eu sou Rafaelly!
 - 🧐 Cursando Ensino Médio Tecnico em Desenvolvimento de Sistemas
-
+- 👽 Gosto de trabalhar com o Javasript 
+- 😎 Adoro jogar vôlei, escutar música e assistir futebol
 
 <div align= "center">
   
@@ -10,7 +11,7 @@
   ![Express](https://img.shields.io/badge/-Express-6cc24a?style=for-the-badge&logo=express&logoColor=white)
   ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=ebebeb)
   ![CSS3](https://img.shields.io/badge/-CSS3-2965F1?style=for-the-badge&logo=css3&logoColor=white)
-  ![Python](https://img.shields.io/badge/-Python-306998?style=for-the-badge&logo=python&logoColor=FFD43B)
+  
 
 
 Perfil destinado aos projetos realizados em sala de aula!
